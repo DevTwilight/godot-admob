@@ -7,7 +7,7 @@ icon: fontawesome/solid/link
 
 - [AssetLib Entry Android](https://godotengine.org/asset-library/asset/2548)
 - [AssetLib Entry iOS](https://godotengine.org/asset-library/asset/3178)
-- [Asset Store](https://store-beta.godotengine.org/asset/cengiz/admob-plugin)
+- [Asset Store](https://store.godotengine.org/asset/cengiz/admob-plugin)
 - [License](https://github.com/godot-sdk-integrations/godot-admob/blob/main/LICENSE)
 - [Credits](https://github.com/godot-sdk-integrations/godot-admob/blob/main/docs/README.md#credits)
 - [Tutorials](https://github.com/godot-sdk-integrations/godot-admob/blob/main/docs/README.md#video-tutorials)
