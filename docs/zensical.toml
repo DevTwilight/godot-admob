@@ -1,10 +1,11 @@
 [project]
-site_name = "godot-admob documentation"
+site_name = "godot-admob"
 site_description = "A Godot plugin that provides a unified GDScript interface for integrating Google Mobile Ads SDK on Android and iOS."
 site_author = "godot-sdk-integrations"
 copyright = "Copyright © 2026 godot-sdk-integrations"
 site_url = "https://godot-sdk-integrations.github.io/godot-admob/"
 
+strict = true
 docs_dir  = "content"
 use_directory_urls = false
 edit_uri  = "edit/main/docs/content/"
@@ -88,9 +89,6 @@ media = "(prefers-color-scheme: dark)"
 
 [project.markdown_extensions.admonition]
 [project.markdown_extensions.tables]
-[project.markdown_extensions.pymdownx.inlinehilite]
-[project.markdown_extensions.pymdownx.snippets]
-[project.markdown_extensions.pymdownx.superfences]
 
 [project.markdown_extensions.pymdownx.emoji]
 emoji_index = "zensical.extensions.emoji.twemoji"
