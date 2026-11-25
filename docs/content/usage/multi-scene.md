@@ -17,6 +17,6 @@ The recommended way to use the `Admob Plugin` in a multi-scene Godot project is 
 
 After setting this scene as an `Autoload`, the `Admob Plugin` methods can be invoked from any scene as shown in the following example:
 
-```
+```gdscript
 AdManager.admob_node.show_banner()
 ```
